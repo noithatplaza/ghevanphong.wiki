@@ -90,3 +90,5 @@ Bạn ở HÀ NỘI muốn sử dụng dịch vụ nội thất PLAZA liên hệ
 
 Hotline:Mr.Cường 0963.360.360 / 0246.686.7890
 Địa chỉ: Số 106, ngõ 169 Tây Sơn, Đống Đa, Hà Nội
+
+Xem chi tiết : http://noithatplaza.com/cach-sua-chua-tu-bep-tai-nha/
